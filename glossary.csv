@@ -1,0 +1,41 @@
+term,definition
+5G Core,Core network functions in 5G (AMF/SMF/UPF)
+AMF,Access and Mobility Management Function
+SMF,Session Management Function
+UPF,User Plane Function
+gNB,5G base station (Next Generation NodeB)
+UE,User Equipment
+RAN,Radio Access Network
+N2,Control-plane interface between gNB and AMF
+N3,User-plane interface between gNB and UPF
+QoS,Quality of Service
+PDU Session,Packet Data Unit session
+Network slice,Logical partition of network resources
+DNN,Data Network Name
+PLMN,Public Land Mobile Network
+NR,New Radio
+LTE,4G mobile standard
+EPC,LTE core network
+Handover,Transfer of connection between cells
+Latency,Time delay in the network
+Throughput,Data transfer rate
+SINR,Signal-to-Interference-plus-Noise Ratio
+RSRP,Reference Signal Received Power
+RSRQ,Reference Signal Received Quality
+RRC,Radio Resource Control
+NAS,Non-Access Stratum
+SCTP,Transport protocol used for signaling
+GTP-U,User plane tunneling protocol
+DNS,Domain Name System
+Firewall,Network traffic filtering system
+TLS,Transport Layer Security
+KPI,Key Performance Indicator
+Cell,Coverage area of a base station
+PCI,Physical Cell ID
+IMS,IP Multimedia Subsystem
+SIM,Subscriber Identity Module
+CU,Central Unit
+DU,Distributed Unit
+Alarm,System notification of abnormal condition
+Log level,Verbosity level of logging
+Changelog,Record of document/product changes

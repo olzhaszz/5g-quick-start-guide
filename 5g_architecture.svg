@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320">
+  <rect x="40" y="60" width="180" height="90" fill="#e6e6e6" stroke="#333"/>
+  <text x="130" y="110" font-size="18" text-anchor="middle" font-family="Arial">UE</text>
+  <rect x="270" y="60" width="180" height="90" fill="#e6e6e6" stroke="#333"/>
+  <text x="360" y="110" font-size="18" text-anchor="middle" font-family="Arial">gNB</text>
+  <rect x="500" y="40" width="360" height="130" fill="#e6e6e6" stroke="#333"/>
+  <text x="680" y="85" font-size="18" text-anchor="middle" font-family="Arial">5G Core</text>
+  <text x="680" y="115" font-size="14" text-anchor="middle" font-family="Arial">(AMF, SMF, UPF)</text>
+  <line x1="220" y1="105" x2="270" y2="105" stroke="#333" stroke-width="3"/>
+  <line x1="450" y1="105" x2="500" y2="105" stroke="#333" stroke-width="3"/>
+  <text x="245" y="95" font-size="12" text-anchor="middle" font-family="Arial">RAN</text>
+  <text x="475" y="95" font-size="12" text-anchor="middle" font-family="Arial">N2/N3</text>
+</svg>
