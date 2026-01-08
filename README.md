@@ -2,7 +2,7 @@
 
 A portfolio project showing customer-style technical documentation using **Markdown + Git**, plus diagrams, glossary, and a user test dataset.
 
-> The included user test dataset is **demo data** designed to show ~**30–40%** onboarding time reduction.
+> The included user test dataset is **demo data** designed to show ~**31%** onboarding time reduction.
 > Replace it with your real test results.
 
 ## Contents
